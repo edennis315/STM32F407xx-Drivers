@@ -1,0 +1,5 @@
+../Src/090i2c_master_tx_testing.c:19:6:delay	2
+../Src/090i2c_master_tx_testing.c:32:6:I2C1_GPIOInits	1
+../Src/090i2c_master_tx_testing.c:58:6:I2C1_Inits	1
+../Src/090i2c_master_tx_testing.c:70:6:GPIO_ButtonInit	1
+../Src/090i2c_master_tx_testing.c:86:5:main	2
